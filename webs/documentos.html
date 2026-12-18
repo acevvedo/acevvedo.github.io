@@ -1,0 +1,103 @@
+<!doctype html>
+<!-- © 2026 Nicolás Acevedo (@acevvedoo). Diseño y código originales, escritos desde cero (no es una plantilla ni una web prefabricada). Todos los derechos reservados. -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PDFs y formularios · @acevvedoo</title>
+<meta name="description" content="Guías, catálogos, presupuestos e imprenta, y formularios que te mandan los clientes directos a WhatsApp.">
+<meta name="author" content="Nicolás Acevedo (@acevvedoo)">
+<meta name="copyright" content="© 2026 Nicolás Acevedo · @acevvedoo">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Instrument+Serif:ital@0;1&family=Cormorant+Garamond:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="_base/fx.css">
+<link rel="stylesheet" href="_base/fondo.css">
+<link rel="stylesheet" href="_base/marca.css">
+<link rel="stylesheet" href="_base/sitio.css">
+</head>
+<body data-fondo data-pagina="documentos">
+<script>document.documentElement.classList.add('js')</script>
+<main>
+<header class="wrap capitulo cabeza">
+  <span class="num" aria-hidden="true">04</span>
+  <div><span class="k">PDFs y formularios · para vender mejor</span><h1 data-fx="split" data-by="words">PDFs y <em>formularios.</em></h1>
+    <p data-fx="reveal" data-delay=".3">Documentos que dan confianza y formularios que te traen clientes directos a tu WhatsApp.</p>
+    <nav class="saltos" aria-label="En esta página" data-fx="reveal" data-delay=".45"><a href="#documentos">PDFs e imprenta</a><a href="#formularios">Formularios</a></nav></div>
+</header>
+
+<div class="wrap">
+<section class="sv" id="documentos">
+  <div class="sv-cab">
+    <div><span class="k" data-r>PDFs, documentos e imprenta</span><h2 data-r>Documentos que <em>dan confianza.</em></h2><p data-r>Guías, recetarios, catálogos, presupuestos y dosieres. Listos para mandar por WhatsApp o para imprimir: esta carpeta se imprimió entera.</p></div>
+    <span class="sello real" data-r>Todos reales</span>
+  </div>
+  <div class="docs-h" data-r>
+    <figure><img src="servicios/img/doc-carpeta-1.jpg" alt="Portada de una carpeta impresa" width="1000" height="707" loading="lazy"><figcaption class="pie-img">Carpeta impresa de 19 hojas</figcaption></figure>
+    <figure><img src="servicios/img/doc-carpeta-3.jpg" alt="Hoja de la carpeta: mismo peso, distinto cuerpo" width="1000" height="707" loading="lazy"><figcaption class="pie-img">Hojas explicativas para clientes</figcaption></figure>
+    <figure><img src="servicios/img/doc-potencia-1.jpg" alt="Guía en PDF horizontal" width="1000" height="563" loading="lazy"><figcaption class="pie-img">Guía horizontal de 17 páginas</figcaption></figure>
+  </div>
+  <div class="docs-v" data-r>
+    <img src="servicios/img/doc-recetas-1.jpg" alt="Portada de un recetario en PDF" width="600" height="840" loading="lazy">
+    <img src="servicios/img/doc-recetas-2.jpg" alt="Página del recetario: tortitas" width="600" height="840" loading="lazy">
+    <img src="servicios/img/doc-snacks-1.jpg" alt="Portada de la guía Snack ideas" width="500" height="889" loading="lazy">
+    <img src="servicios/img/doc-snacks-2.jpg" alt="Página de la guía Snack ideas" width="500" height="889" loading="lazy">
+  </div>
+  <div class="chips" data-r><span>Presupuestos</span><span>Catálogos</span><span>Cartas y menús</span><span>Tarjetas de visita</span><span>Camisetas y uniformes</span><span>Lonas y roll-ups</span><span>Carpetas</span></div>
+</section>
+
+<section class="sv" id="formularios">
+  <div class="sv-cab">
+    <div><span class="k" data-r>Formularios</span><h2 data-r>Formularios que <em>traen clientes.</em></h2><p data-r>Tu cliente rellena lo que quiere y a ti te llega el mensaje ya ordenado a tu WhatsApp. Pruébalo: cambia los datos.</p></div>
+    <a class="bt" href="webs.html#pro" data-r>Incluido en las webs Pro y Luxury →</a>
+  </div>
+  <div class="form-demo" data-r>
+    <div class="movil"><form class="pant" id="form">
+      <h4>Reserva tu cita</h4>
+      <label>Nombre<input id="f-nombre" value="Laura" autocomplete="off"></label>
+      <label>Servicio<select id="f-serv"><option>Limpieza dental</option><option>Revisión</option><option>Blanqueamiento</option><option>Ortodoncia invisible</option></select></label>
+      <label>Día</label>
+      <div class="dias" id="dias"><button type="button" aria-pressed="false">Lun</button><button type="button" aria-pressed="true">Mar</button><button type="button" aria-pressed="false">Mié</button><button type="button" aria-pressed="false">Jue</button></div>
+      <button class="enviar" type="submit">Enviar</button>
+    </form></div>
+    <div class="movil"><div class="chat">
+      <div class="top"><i></i><span id="c-quien">Laura · nueva cita</span></div>
+      <p class="burbuja" id="burbuja"></p>
+      <small>Así te llega a ti</small>
+    </div></div>
+    <div class="usos">
+      <div><b>Citas y reservas</b><span>Clínicas, estética, restaurantes.</span></div>
+      <div><b>Pedidos y presupuestos</b><span>Tiendas, reformas, eventos.</span></div>
+      <div><b>Tests «¿qué necesitas?»</b><span>Recomiendan el servicio justo.</span></div>
+      <div><b>Fichas y encuestas</b><span>Altas de clientes y opiniones.</span></div>
+    </div>
+  </div>
+</section>
+</div>
+</main>
+<script src="_base/sitio.js"></script>
+<script>
+{
+  // formulario en vivo
+  const nom = document.getElementById('f-nombre'), serv = document.getElementById('f-serv'), dias = document.getElementById('dias');
+  const bur = document.getElementById('burbuja'), quien = document.getElementById('c-quien');
+  const DIAS = { Lun: 'el lunes', Mar: 'el martes', 'Mié': 'el miércoles', Jue: 'el jueves' };
+  function msg() {
+    const n = nom.value.trim() || 'un cliente', d = dias.querySelector('[aria-pressed=true]').textContent;
+    bur.textContent = `Hola, soy ${n}. Quiero cita para ${serv.value.toLowerCase()}, ${DIAS[d]}. ¿Tenéis hueco?`;
+    quien.textContent = `${n} · nueva cita`;
+  }
+  nom.addEventListener('input', msg); serv.addEventListener('change', msg);
+  dias.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+    dias.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); msg();
+  }));
+  document.getElementById('form').addEventListener('submit', e => {
+    e.preventDefault(); msg(); bur.classList.add('pop'); setTimeout(() => bur.classList.remove('pop'), 300);
+  });
+  msg();
+}
+</script>
+<script src="_base/fx.js" defer></script>
+<script src="_base/fondo.js" defer></script>
+</body>
+</html>

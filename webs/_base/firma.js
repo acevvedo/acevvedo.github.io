@@ -9,7 +9,7 @@
 (() => {
   const s = document.currentScript, modo = s?.dataset.modo || 'plantilla';
   const base = s.src.replace(/firma\.js.*$/, '');           // carpeta _base/
-  const cat = base.replace(/_base\/$/, 'index.html');       // catálogo
+  const cat = base.replace(/_base\/$/, 'webs.html');        // catálogo de webs
   const css = `
   .acv-firma{position:fixed;left:14px;bottom:14px;z-index:2147483000;display:flex;align-items:center;gap:10px;padding:6px 14px 6px 6px;border-radius:99px;
     background:rgba(20,18,24,.78);color:#fff;font:600 13px/1.1 "Inter Tight",system-ui,sans-serif;letter-spacing:-.01em;text-decoration:none;

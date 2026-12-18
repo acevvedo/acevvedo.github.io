@@ -1,0 +1,58 @@
+<!doctype html>
+<!-- © 2026 Nicolás Acevedo (@acevvedoo). Diseño y código originales, escritos desde cero (no es una plantilla ni una web prefabricada). Todos los derechos reservados. -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vídeo animado · @acevvedoo</title>
+<meta name="description" content="Vídeos animados en 3D: tu producto o tu servicio explicado en 30 segundos, con guion, voz y subtítulos.">
+<meta name="author" content="Nicolás Acevedo (@acevvedoo)">
+<meta name="copyright" content="© 2026 Nicolás Acevedo · @acevvedoo">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Instrument+Serif:ital@0;1&family=Cormorant+Garamond:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="_base/fx.css">
+<link rel="stylesheet" href="_base/fondo.css">
+<link rel="stylesheet" href="_base/marca.css">
+<link rel="stylesheet" href="_base/sitio.css">
+</head>
+<body data-fondo data-pagina="video">
+<script>document.documentElement.classList.add('js')</script>
+<main>
+<header class="wrap capitulo cabeza">
+  <span class="num" aria-hidden="true">03</span>
+  <div><span class="k">Vídeo · lo que más se lleva</span><h1 data-fx="split" data-by="words">Vídeo <em>animado.</em></h1>
+    <p data-fx="reveal" data-delay=".3">Explicar algo con animación engancha muchísimo en redes. Imagina tu producto o tu servicio explicado así, en 30 segundos.</p></div>
+</header>
+
+<div class="wrap">
+<section class="sv oscuro" id="video">
+  <div class="sv-cab" style="position:relative">
+    <div><span class="k" data-r>Vídeos en 3D</span><h2 data-r>Guion, voz <em>y animación.</em></h2><p data-r>Estos los hemos hecho nosotros de principio a fin: guion, voz, animación 3D y subtítulos.</p></div>
+    <span class="sello real" data-r>Hechos por nosotros</span>
+  </div>
+  <div class="reels" data-r id="reels"></div>
+  <div class="ideas" data-r>
+    <div><b>Cómo funciona tu producto</b><span>Por dentro, paso a paso, en 3D.</span></div>
+    <div><b>Tu servicio en 30 segundos</b><span>Para la web, redes o anuncios.</span></div>
+    <div><b>Datos de tu sector</b><span>Curiosidades que se comparten solas.</span></div>
+    <div><b>Logo animado y reels</b><span>Intros, subtítulos y edición con ritmo.</span></div>
+  </div>
+</section>
+</div>
+</main>
+<script src="_base/sitio.js"></script>
+<script>
+{
+  // vídeos animados (solo se reproducen cuando se ven)
+  const REELS = [['carga-inalambrica', 'Cómo carga el móvil sin cables'], ['pantalla-tactil', 'Qué hay bajo la pantalla'], ['microondas', 'Cómo calienta un microondas'], ['codigo-barras', 'Qué esconde un código de barras'], ['agujero-tierra', 'Un agujero que cruza la Tierra'], ['narval', 'El cuerno del narval es un diente']];
+  document.getElementById('reels').innerHTML = REELS.map(([v, t]) => `<figure><div class="movil-h"><video src="servicios/img/nexo-${v}.mp4" poster="servicios/img/nexo-${v}.jpg" muted loop playsinline preload="none" aria-label="${t}"></video></div><figcaption>${t}</figcaption></figure>`).join('');
+  const vio = new IntersectionObserver(es => es.forEach(e => { const v = e.target; v.muted = true; e.isIntersecting ? v.play().catch(() => {}) : v.pause(); }), { threshold: .3 });
+  document.querySelectorAll('#reels video').forEach(v => vio.observe(v));
+
+}
+</script>
+<script src="_base/fx.js" defer></script>
+<script src="_base/fondo.js" defer></script>
+</body>
+</html>
