@@ -32,8 +32,8 @@
     <span class="k">Antes de nada</span>
     <h2>Con tu marca, <em>o con una nueva.</em></h2>
     <div class="dos">
-      <div class="op"><i>Ya tengo marca</i><b>La respetamos al detalle</b><span>Tu logo, tus colores y tus letras. Todo lo nuevo sale coherente con lo que ya usas.</span></div>
-      <div class="op"><i>No tengo, o no me gusta</i><b>Te la creamos desde cero</b><span>Logo, colores, tipografías y una guía. A partir de ahí, todo lo demás sale con tu identidad.</span></div>
+      <div class="op"><i>Ya tengo marca</i><b>La respeto al detalle</b><span>Tu logo, tus colores y tus letras. Todo lo nuevo sale coherente con lo que ya usas.</span></div>
+      <div class="op"><i>No tengo, o no me gusta</i><b>Te la creo desde cero</b><span>Logo, colores, tipografías y una guía. A partir de ahí, todo lo demás sale con tu identidad.</span></div>
     </div>
   </div>
 </section>
@@ -41,7 +41,7 @@
 <div class="wrap">
 <section class="sv" id="marca">
   <div class="sv-cab">
-    <div><span class="k" data-r>Marca</span><h2 data-r>Una marca <em>desde cero.</em></h2><p data-r>Logo con sus versiones, colores, tipografías y guía de uso, listo para redes, web e imprenta.</p></div>
+    <div><span class="k" data-r>Marca</span><h2 data-r>Una marca <em>desde cero.</em></h2><p data-r>Logo con sus versiones, colores, tipografías y guía de uso, listo para redes, web e imprenta. Aquí tienes una real y dos ideas, para que te imagines la tuya.</p></div>
   </div>
   <div class="marca-real" data-r>
     <div class="logos">
@@ -56,11 +56,28 @@
       <div class="paleta" aria-label="Paleta de NÁREVA"><span style="background:#f1e6d8"></span><span style="background:#c49a6c"></span><span style="background:#4a2a1c"></span><span style="background:#8fa39c"></span></div>
     </div>
   </div>
+  <div class="marcas-inv">
+    <article class="mi sora" data-r>
+      <div class="mi-mock"><img src="servicios/img/sora-mock.jpg" alt="Aplicaciones de la marca SORA" width="1400" height="875" loading="lazy"></div>
+      <div class="mi-tiles"><img src="servicios/img/sora-logo.jpg" alt="Logo de SORA" width="800" height="800" loading="lazy"><img src="servicios/img/sora-sello.jpg" alt="Sello de SORA" width="800" height="800" loading="lazy"><img src="servicios/img/sora-icono.jpg" alt="Icono de SORA" width="800" height="800" loading="lazy"></div>
+      <div class="mi-txt"><span class="sello ej">Ejemplo</span><h3>SORA <small>· estudio de cerámica</small></h3><p>Calma, luz y hecho a mano. Azul niebla y arena, letras finas y mucho aire. El icono es una taza vista de lado… o el horizonte.</p>
+        <div class="paleta" aria-label="Paleta de SORA"><span style="background:#EFE7DB"></span><span style="background:#B9CBE4"></span><span style="background:#2C3A55"></span><span style="background:#C8A27E"></span></div>
+        <p class="mi-letras">Letras: <b>Italiana</b> + <b>Jost</b></p></div>
+    </article>
+    <article class="mi bordo" data-r>
+      <div class="mi-mock"><img src="servicios/img/bordo-mock.jpg" alt="Aplicaciones de la marca Bordó" width="1400" height="875" loading="lazy"></div>
+      <div class="mi-tiles"><img src="servicios/img/bordo-logo.jpg" alt="Logo de Bordó" width="800" height="800" loading="lazy"><img src="servicios/img/bordo-sello.jpg" alt="Sello de Bordó" width="800" height="800" loading="lazy"><img src="servicios/img/bordo-icono.jpg" alt="Icono de Bordó" width="800" height="800" loading="lazy"></div>
+      <div class="mi-txt"><span class="sello ej">Ejemplo</span><h3>Bordó <small>· vinoteca</small></h3><p>Elegante pero cercana, para beber despacio. Burdeos, crema y rosa empolvado, con una «B» que también es un arco y una copa.</p>
+        <div class="paleta" aria-label="Paleta de Bordó"><span style="background:#5B1A2A"></span><span style="background:#F3E9DC"></span><span style="background:#D9A7A9"></span><span style="background:#1A1012"></span></div>
+        <p class="mi-letras">Letras: <b>Bodoni Moda</b> + <b>DM Sans</b></p></div>
+    </article>
+  </div>
   <div class="demo" data-r>
     <div>
       <span class="k" style="color:var(--lila)">Pruébalo · si ya tienes marca</span>
       <h3>Misma pieza, otra marca</h3>
-      <p>Toca una marca y mira cómo cambia el mismo flyer: colores, letras y tono. Así lo haríamos con la tuya.</p>
+      <p>Es el mismo flyer con cuatro marcas distintas: cambian los colores, las letras y el tono. Así lo haría con la tuya.</p>
+      <p class="marcas-k"><span class="mano" aria-hidden="true">👆</span> Toca una marca para cambiarlo</p>
       <div class="marcas" id="marcas" role="group" aria-label="Elegir marca"></div>
       <div class="ficha">
         <div class="fila"><small>Colores</small><div class="sw" id="sw"></div></div>
@@ -68,44 +85,71 @@
         <div class="fila"><small>Tono</small><span id="tono"></span></div>
       </div>
     </div>
-    <div class="escena"><svg id="flyer" viewBox="0 0 400 500" role="img" aria-label="Flyer de ejemplo"></svg></div>
+    <div class="escena"><svg id="flyer" viewBox="0 0 400 500" role="img" aria-label="Flyer de ejemplo"></svg>
+      <div class="pasa"><button type="button" id="m-ant" aria-label="Marca anterior">‹</button><span id="m-n">1 / 4</span><button type="button" id="m-sig" aria-label="Marca siguiente">›</button></div></div>
   </div>
 </section>
 
 <section class="sv" id="flyers">
   <div class="sv-cab">
-    <div><span class="k" data-r>Flyers y eventos</span><h2 data-r>Para anunciar <em>cualquier cosa.</em></h2><p data-r>Eventos, invitaciones, promociones y ofertas. Cada uno en post, historia y, si hace falta, para imprimir. Algunos se hacen cada semana con la misma plantilla.</p></div>
-    <span class="sello real" data-r>Todos reales</span>
+    <div><span class="k" data-r>Flyers y eventos</span><h2 data-r>Para anunciar <em>cualquier cosa.</em></h2><p data-r>Eventos, invitaciones, promociones y ofertas. Cada uno en post, historia y, si hace falta, para imprimir. Algunos los hago cada semana con la misma plantilla.</p></div>
   </div>
+  <h3 class="subt" data-r>Hechos para clientes <span class="sello real">Reales</span></h3>
   <div class="muro" data-r>
     <figure><img src="servicios/img/fly-domingo.jpg" alt="Flyer de una formación de domingo con el ponente delante del título" width="720" height="900" loading="lazy"><figcaption><b>Evento semanal</b> · el título pasa por detrás de la persona</figcaption></figure>
-    <figure><img src="servicios/img/fly-santiago.jpg" alt="Flyer de una presentación" width="720" height="900" loading="lazy"><figcaption><b>Presentación</b> · con foto real del lugar</figcaption></figure>
-    <figure><img src="servicios/img/fly-cena.jpg" alt="Invitación a una cena de Navidad en un hotel" width="720" height="900" loading="lazy"><figcaption><b>Invitación</b> · cena de empresa</figcaption></figure>
+    <figure><img src="servicios/img/fly-neon.jpg" alt="Flyer de evento presencial en una sala de cine con letras de neón" width="720" height="900" loading="lazy"><figcaption><b>Evento semanal</b> · versión neón, con entrada</figcaption></figure>
+    <figure><img src="servicios/img/fly-presentacion.jpg" alt="Invitación con mi foto: una hora para aprender y emprender" width="810" height="1440" loading="lazy"><figcaption><b>Presentación</b> · la mía, con foto real</figcaption></figure>
     <figure><img src="servicios/img/fly-facial.jpg" alt="Flyer de tarjeta regalo para un taller facial" width="720" height="900" loading="lazy"><figcaption><b>Promoción</b> · tarjeta regalo de Navidad</figcaption></figure>
-    <figure><img src="servicios/img/fly-exito.jpg" alt="Flyer de un evento con invitado especial" width="720" height="900" loading="lazy"><figcaption><b>Evento</b> · con invitado especial</figcaption></figure>
     <figure><img src="servicios/img/fly-asesoria.jpg" alt="Flyer de una oferta de Navidad" width="720" height="900" loading="lazy"><figcaption><b>Oferta</b> · campaña de Navidad</figcaption></figure>
-    <figure><img src="servicios/img/fly-invitacion.jpg" alt="Flyer de invitación" width="720" height="900" loading="lazy"><figcaption><b>Invitación</b> · mensaje de tú a tú</figcaption></figure>
+    <figure><img src="servicios/img/fly-cena.jpg" alt="Invitación a una cena de Navidad en un hotel" width="720" height="900" loading="lazy"><figcaption><b>Invitación</b> · cena de empresa</figcaption></figure>
+  </div>
+  <h3 class="subt" data-r>Ideas para otros negocios <span class="sello ej">Ejemplos</span> <small>· con fotos de banco, listas para tu marca</small></h3>
+  <div class="muro" data-r>
+    <figure><img src="servicios/img/fly-kofi.jpg" alt="Flyer de una cafetería anunciando un latte de pistacho" width="900" height="1125" loading="lazy"><figcaption><b>Cafetería</b> · nuevo en carta</figcaption></figure>
+    <figure><img src="servicios/img/fly-navaja.jpg" alt="Flyer de una barbería: martes de barba, 2x1" width="900" height="1125" loading="lazy"><figcaption><b>Barbería</b> · oferta de cada martes</figcaption></figure>
+    <figure><img src="servicios/img/fly-lumen.jpg" alt="Flyer de un estudio de pilates: tu primera clase gratis" width="900" height="1125" loading="lazy"><figcaption><b>Pilates</b> · clase de prueba</figcaption></figure>
+    <figure><img src="servicios/img/fly-merlo.jpg" alt="Flyer de brunch de domingo de un restaurante" width="900" height="1125" loading="lazy"><figcaption><b>Restaurante</b> · brunch de domingo</figcaption></figure>
+    <figure><img src="servicios/img/fly-noma.jpg" alt="Flyer de rebajas de invierno de una tienda de ropa" width="900" height="1125" loading="lazy"><figcaption><b>Tienda de ropa</b> · rebajas −40 %</figcaption></figure>
+    <figure><img src="servicios/img/fly-bordo.jpg" alt="Flyer de una cata de vinos a ciegas" width="900" height="1125" loading="lazy"><figcaption><b>Vinoteca</b> · cata a ciegas</figcaption></figure>
   </div>
 </section>
 
 <section class="sv" id="redes">
   <div class="sv-cab">
     <div><span class="k" data-r>Redes sociales</span><h2 data-r>Contenido <em>que se guarda.</em></h2><p data-r>Carruseles e historias con el estilo de tu marca, también interactivas: encuestas, quiz, preguntas. Ideal como pack mensual.</p></div>
-    <span class="sello real" data-r>Todos reales</span>
   </div>
-  <h3 class="subt" data-r>Carrusel <small>· desliza</small></h3>
+  <h3 class="subt" data-r>Carrusel educativo <span class="sello real">Real</span> <small>· desliza</small></h3>
   <div class="fila-scroll carru" data-r>
     <img src="servicios/img/carrusel-1.jpg" alt="Portada de carrusel: ¿Mito o verdad?" width="720" height="900" loading="lazy">
     <img src="servicios/img/carrusel-3.jpg" alt="Diapositiva de carrusel: los carbohidratos engordan, mito" width="720" height="900" loading="lazy">
     <img src="servicios/img/carrusel-5.jpg" alt="Diapositiva de carrusel: la proteína quita el hambre, verdad" width="720" height="900" loading="lazy">
   </div>
-  <h3 class="subt" data-r>Historias <small>· series educativas e interactivas</small></h3>
+  <h3 class="subt" data-r>Carrusel unido · taller de cerámica <span class="sello ej">Ejemplo</span> <small>· una línea y las fotos pasan de una diapositiva a otra</small></h3>
+  <div class="fila-scroll unido" data-r>
+    <img src="servicios/img/car-sora-1.jpg" alt="Portada: así nace una taza" width="900" height="1125" loading="lazy">
+    <img src="servicios/img/car-sora-2.jpg" alt="Paso 1: amasar el barro" width="900" height="1125" loading="lazy">
+    <img src="servicios/img/car-sora-3.jpg" alt="Paso 2: subirlo al torno" width="900" height="1125" loading="lazy">
+    <img src="servicios/img/car-sora-4.jpg" alt="Paso 3: pulir y secar" width="900" height="1125" loading="lazy">
+    <img src="servicios/img/car-sora-5.jpg" alt="Paso 4: esmaltar y hornear, con invitación al taller" width="900" height="1125" loading="lazy">
+  </div>
+  <h3 class="subt" data-r>Carrusel unido · interiorismo <span class="sello ej">Ejemplo</span> <small>· una sola foto ocupa dos diapositivas</small></h3>
+  <div class="fila-scroll unido" data-r>
+    <img src="servicios/img/car-alba-1.jpg" alt="Portada: 5 trucos para que tu salón parezca más grande" width="900" height="1125" loading="lazy">
+    <img src="servicios/img/car-alba-2.jpg" alt="Truco 1: un espejo frente a la ventana" width="900" height="1125" loading="lazy">
+    <img src="servicios/img/car-alba-3.jpg" alt="Trucos 2 y 3: muebles con patas y paredes del mismo tono" width="900" height="1125" loading="lazy">
+    <img src="servicios/img/car-alba-4.jpg" alt="Truco 4: cortinas desde el techo" width="900" height="1125" loading="lazy">
+    <img src="servicios/img/car-alba-5.jpg" alt="Truco 5: menos cosas, más aire" width="900" height="1125" loading="lazy">
+  </div>
+  <h3 class="subt" data-r>Historias <span class="sello real">Reales</span> <small>· series educativas e interactivas</small></h3>
   <div class="fila-scroll" data-r>
     <div class="movil-h"><img src="servicios/img/hist-dic-1.jpg" alt="Historia: consejos para diciembre" width="540" height="960" loading="lazy"></div>
     <div class="movil-h"><img src="servicios/img/hist-dic-4.jpg" alt="Historia: proteína en cada comida" width="540" height="960" loading="lazy"></div>
     <div class="movil-h"><img src="servicios/img/hist-cal-1.jpg" alt="Historia de quiz: cuántas calorías tiene" width="540" height="960" loading="lazy"></div>
     <div class="movil-h"><img src="servicios/img/hist-fibra-1.jpg" alt="Historia: el nutriente que casi nadie come suficiente" width="540" height="960" loading="lazy"></div>
     <div class="movil-h"><img src="servicios/img/hist-fibra-3.jpg" alt="Historia: dónde está la fibra" width="540" height="960" loading="lazy"></div>
+    <div class="movil-h"><img src="servicios/img/hist-navidad-1.jpg" alt="Historia: cómo disfrutar la Navidad sin pasarse" width="720" height="1280" loading="lazy"></div>
+    <div class="movil-h"><img src="servicios/img/hist-cal2-2.jpg" alt="Historia de quiz: pediste algo sano y ligerito" width="720" height="1280" loading="lazy"></div>
+    <div class="movil-h"><img src="servicios/img/hist-mito-1.jpg" alt="Historia interactiva: ¿verdad o mito?" width="720" height="1280" loading="lazy"></div>
   </div>
 </section>
 </div>
@@ -115,10 +159,10 @@
 {
   // misma pieza, otra marca
   const M = [
+    { n: 'Diaman Group', bg: '#07090d', fg: '#f4efe6', ac: '#d6b26a', acTx: '#07090d', img: '#141a22', mut: '#9aa1aa', ff: '"Cormorant Garamond", Georgia, serif', fw: 500, it2: true, top: 'DIAMAN GROUP', t1: 'Tu empresa', t2: 'en Dubái', cta: 'Agenda una llamada', pie: 'Empresas · residencia · viajes', ico: 'torre', letra: 'Cormorant Garamond, la de su web', tono: 'Lujo sereno' },
     { n: 'Clínica dental', bg: '#0E2A33', fg: '#F2F5F4', ac: '#8FD3C7', acTx: '#0E2A33', img: '#16404C', mut: '#9DB5B8', ff: 'Georgia, serif', fw: 400, it2: true, top: 'CLÍNICA ALBA', t1: 'Tu sonrisa,', t2: 'revisada gratis', cta: 'Pide tu cita', pie: 'Revisión + limpieza · todo enero', ico: 'sonrisa', letra: 'Georgia, clásica y seria', tono: 'Sobria y de confianza' },
     { n: 'Gimnasio', bg: '#111214', fg: '#F2F2F2', ac: '#FF6A3D', acTx: '#111214', img: '#1E2023', mut: '#8C8F94', ff: '"Arial Black", Arial, sans-serif', fw: 900, top: 'PULSO', t1: 'PRIMER', t2: 'MES −50%', cta: 'APÚNTATE', pie: 'Plazas limitadas · enero', ico: 'pesa', letra: 'Arial Black, gruesa y en mayúsculas', tono: 'Fuerte y directo' },
-    { n: 'Restaurante', bg: '#F3EAD9', fg: '#7B2D3B', ac: '#7B2D3B', acTx: '#F3EAD9', img: '#E9DCC4', mut: '#8A7F6A', ff: 'Georgia, serif', fw: 400, it1: true, it2: true, top: 'CASA MERLO', t1: 'Menú de', t2: 'Navidad', cta: 'Reserva tu mesa', pie: '24 y 31 de diciembre', ico: 'plato', letra: 'Georgia cursiva, cálida', tono: 'Cálido y clásico' },
-    { n: 'Diaman Group', bg: '#07090d', fg: '#f4efe6', ac: '#d6b26a', acTx: '#07090d', img: '#141a22', mut: '#9aa1aa', ff: '"Cormorant Garamond", Georgia, serif', fw: 500, it2: true, top: 'DIAMAN GROUP', t1: 'Tu empresa', t2: 'en Dubái', cta: 'Agenda una llamada', pie: 'Empresas · residencia · viajes', ico: 'torre', letra: 'Cormorant Garamond, la de su web', tono: 'Lujo sereno' }
+    { n: 'Restaurante', bg: '#F3EAD9', fg: '#7B2D3B', ac: '#7B2D3B', acTx: '#F3EAD9', img: '#E9DCC4', mut: '#8A7F6A', ff: 'Georgia, serif', fw: 400, it1: true, it2: true, top: 'CASA MERLO', t1: 'Menú de', t2: 'Navidad', cta: 'Reserva tu mesa', pie: '24 y 31 de diciembre', ico: 'plato', letra: 'Georgia cursiva, cálida', tono: 'Cálido y clásico' }
   ];
   const ICO = {
     sonrisa: m => `<circle cx="200" cy="286" r="62" fill="${m.ac}" opacity=".22"/><path d="M160 278 Q200 324 240 278" fill="none" stroke="${m.fg}" stroke-width="7" stroke-linecap="round"/>`,
@@ -143,13 +187,21 @@
     document.getElementById('letra').textContent = m.letra;
     document.getElementById('tono').textContent = m.tono;
     cont.querySelectorAll('button').forEach((b, j) => b.setAttribute('aria-pressed', j === i));
+    document.getElementById('m-n').textContent = (i + 1) + ' / ' + M.length;
+    actual = i;
   }
-  cont.innerHTML = M.map(m => `<button type="button" aria-pressed="false">${m.n}</button>`).join('');
-  cont.querySelectorAll('button').forEach((b, i) => b.addEventListener('click', () => {
-    flyer.classList.add('cambia');
-    setTimeout(() => { pintar(i); flyer.classList.remove('cambia'); }, 220);
-  }));
-  pintar(3);
+  let actual = 0, tocado = false;
+  cont.innerHTML = M.map(m => `<button type="button" aria-pressed="false"><i style="background:linear-gradient(135deg,${m.bg} 50%,${m.ac} 50%)"></i>${m.n}</button>`).join('');
+  const ir = i => { flyer.classList.add('cambia'); setTimeout(() => { pintar((i + M.length) % M.length); flyer.classList.remove('cambia'); }, 220); };
+  const toca = i => { tocado = true; document.querySelector('.demo').classList.add('tocado'); ir(i); };
+  cont.querySelectorAll('button').forEach((b, i) => b.addEventListener('click', () => toca(i)));
+  document.getElementById('m-ant').addEventListener('click', () => toca(actual - 1));
+  document.getElementById('m-sig').addEventListener('click', () => toca(actual + 1));
+  pintar(0);
+  // mientras nadie toque, va cambiando solo para que se vea que se puede
+  let visible = false;
+  new IntersectionObserver(es => { visible = es[0].isIntersecting; }, { threshold: .4 }).observe(document.querySelector('.demo'));
+  setInterval(() => { if (visible && !tocado && !matchMedia('(prefers-reduced-motion: reduce)').matches) ir(actual + 1); }, 3200);
 
 }
 </script>

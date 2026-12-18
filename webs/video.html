@@ -29,8 +29,8 @@
 <div class="wrap">
 <section class="sv oscuro" id="video">
   <div class="sv-cab" style="position:relative">
-    <div><span class="k" data-r>Vídeos en 3D</span><h2 data-r>Guion, voz <em>y animación.</em></h2><p data-r>Estos los hemos hecho nosotros de principio a fin: guion, voz, animación 3D y subtítulos.</p></div>
-    <span class="sello real" data-r>Hechos por nosotros</span>
+    <div><span class="k" data-r>Vídeos en 3D</span><h2 data-r>Guion, voz <em>y animación.</em></h2><p data-r>Estos los he hecho yo de principio a fin: guion, voz, animación 3D y subtítulos.</p></div>
+    <span class="sello real" data-r>Hechos por mí</span>
   </div>
   <div class="reels" data-r id="reels"></div>
   <div class="ideas" data-r>
@@ -46,8 +46,15 @@
 <script>
 {
   // vídeos animados (solo se reproducen cuando se ven)
-  const REELS = [['carga-inalambrica', 'Cómo carga el móvil sin cables'], ['pantalla-tactil', 'Qué hay bajo la pantalla'], ['microondas', 'Cómo calienta un microondas'], ['codigo-barras', 'Qué esconde un código de barras'], ['agujero-tierra', 'Un agujero que cruza la Tierra'], ['narval', 'El cuerno del narval es un diente']];
-  document.getElementById('reels').innerHTML = REELS.map(([v, t]) => `<figure><div class="movil-h"><video src="servicios/img/nexo-${v}.mp4" poster="servicios/img/nexo-${v}.jpg" muted loop playsinline preload="none" aria-label="${t}"></video></div><figcaption>${t}</figcaption></figure>`).join('');
+  const REELS = [
+    ['carga-inalambrica', 'Cómo carga el móvil sin cables', 'Bobinas, imanes y corriente que viaja por el aire, enseñado por dentro.', 'Ideal para: tiendas de tecnología'],
+    ['pantalla-tactil', 'Qué hay bajo la pantalla', 'Capa a capa, lo que pasa cuando tocas el cristal.', 'Ideal para: reparación de móviles'],
+    ['microondas', 'Cómo calienta un microondas', 'Las ondas, el agua de la comida y por qué gira el plato.', 'Ideal para: electrodomésticos y cocina'],
+    ['codigo-barras', 'Qué esconde un código de barras', 'Un objeto de todos los días que nadie sabe leer.', 'Ideal para: comercio y logística'],
+    ['agujero-tierra', 'Un agujero que cruza la Tierra', 'Una pregunta curiosa que engancha hasta el final.', 'Ideal para: contenido que se comparte'],
+    ['narval', 'El cuerno del narval es un diente', 'Un dato sorprendente contado en 30 segundos.', 'Ideal para: educación y divulgación']
+  ];
+  document.getElementById('reels').innerHTML = REELS.map(([v, t, d, u], i) => `<figure><div class="movil-h"><video src="servicios/img/nexo-${v}.mp4" poster="servicios/img/nexo-${v}.jpg" muted loop playsinline preload="none" aria-label="${t}"></video></div><figcaption><i>0${i + 1}</i><b>${t}</b><span>${d}</span><small>Guion · voz · 3D · subtítulos</small><em>${u}</em></figcaption></figure>`).join('');
   const vio = new IntersectionObserver(es => es.forEach(e => { const v = e.target; v.muted = true; e.isIntersecting ? v.play().catch(() => {}) : v.pause(); }), { threshold: .3 });
   document.querySelectorAll('#reels video').forEach(v => vio.observe(v));
 

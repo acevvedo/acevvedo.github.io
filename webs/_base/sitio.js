@@ -13,7 +13,7 @@ const PAGINAS = [
   { id: 'video', url: 'video.html', n: '03', t: 'Vídeo animado', corto: 'Vídeo', d: 'Tu producto o servicio explicado en 3D.', subs: [] },
   { id: 'documentos', url: 'documentos.html', n: '04', t: 'PDFs y formularios', corto: 'PDFs', d: 'Guías, catálogos y reservas por WhatsApp.',
     subs: [['documentos', 'PDFs e imprenta'], ['formularios', 'Formularios']] },
-  { id: 'proceso', url: 'proceso.html', n: '05', t: 'Cómo trabajamos', corto: 'Cómo trabajamos', d: 'Pasos, tiempos y packs de diseño.',
+  { id: 'proceso', url: 'proceso.html', n: '05', t: 'Cómo trabajo', corto: 'Cómo trabajo', d: 'Pasos, tiempos y packs de diseño.',
     subs: [['proceso', 'Pasos y tiempos'], ['mas-packs', 'Packs de diseño']] },
 ];
 const SVG_WA = '<svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>';
@@ -47,14 +47,14 @@ const SVG_WA = '<svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d=
   <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menú">
     <div class="dentro">
       <div class="arriba"><b>¿Qué quieres <em>ver?</em></b><button class="cerrar" id="cerrar" type="button" aria-label="Cerrar el menú">×</button></div>
-      <a class="ir-inicio${yo === 'inicio' ? ' on' : ''}" href="${R}index.html"><span>←</span> Inicio · quiénes somos y qué hacemos</a>
+      <a class="ir-inicio${yo === 'inicio' ? ' on' : ''}" href="${R}index.html"><span>←</span> Inicio · quién soy y qué hago</a>
       <div class="caps">${PAGINAS.map(p => `
         <div class="cm${p.id === 'webs' ? ' web' : ''}${es(p) ? ' on' : ''}"><a href="${R + p.url}"><i>${p.n}</i><b>${p.t}</b><small>${p.d}</small></a>${p.id === 'webs' ? '<span class="estrella">Lo principal</span>' : ''}${p.id === yo ? '<span class="aqui">Estás aquí</span>' : ''}
           ${p.subs.length ? `<ul>${p.subs.map(([h, t]) => `<li><a href="${enlace(p, h)}">${t}</a></li>`).join('')}</ul>` : ''}
           ${(p.hijas || []).map(h => `<a class="hija${h.id === yo ? ' on' : ''}" href="${R + h.url}"><span class="flecha">↳</span><span><small>Subpágina</small><b>${h.t}</b><em>${h.d}</em></span>${h.id === yo ? '<span class="aqui2">Estás aquí</span>' : '<span class="ir">→</span>'}</a>`).join('')}</div>`).join('')}
       </div>
       <div class="bts-m">
-        <a class="wa" href="${WA(msg)}" target="_blank" rel="noopener">${SVG_WA}Escríbenos por WhatsApp</a>
+        <a class="wa" href="${WA(msg)}" target="_blank" rel="noopener">${SVG_WA}Escríbeme por WhatsApp</a>
         <a class="ig" href="https://ig.me/m/acevvedoo" target="_blank" rel="noopener"><img src="${R}_base/ig.png" alt="">Escríbeme por Instagram</a>
       </div>
     </div>
@@ -75,9 +75,9 @@ const SVG_WA = '<svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d=
     <div class="caja" data-r>
       <span class="k">¿Hablamos?</span>
       <h2>¿Te imaginas tu negocio <em>así?</em></h2>
-      <p class="intro">Cuéntanos qué tienes y qué necesitas, y te decimos cómo quedaría. Si ya tienes web, redes o un PDF que no te convence, mándanoslo y te decimos qué le cambiaríamos.</p>
+      <p class="intro">Cuéntame qué tienes y qué necesitas, y te digo cómo quedaría. Si ya tienes web, redes o un PDF que no te convence, mándamelo y te digo qué le cambiaría.</p>
       <div class="bts">
-        <a class="wa fx-btn-fill" href="${WA(msg)}" target="_blank" rel="noopener">${SVG_WA}Escríbenos por WhatsApp</a>
+        <a class="wa fx-btn-fill" href="${WA(msg)}" target="_blank" rel="noopener">${SVG_WA}Escríbeme por WhatsApp</a>
         <a class="ig fx-btn-fill" href="https://ig.me/m/acevvedoo" target="_blank" rel="noopener"><img src="${R}_base/ig.png" alt="">Escríbeme por Instagram</a>
       </div>
       <p class="nota">Respuesta en persona · Presupuesto sin compromiso</p>
