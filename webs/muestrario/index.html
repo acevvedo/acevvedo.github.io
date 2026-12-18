@@ -6,11 +6,13 @@
 <meta name="copyright" content="© 2026 Nicolás Acevedo · @acevvedoo">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Muestrario de efectos</title>
+<title>Efectos para tu web · @acevvedoo</title>
 <meta name="description" content="Efectos web numerados para elegir: kinetic type, liquid morph, glassmorphism, gradient mesh, partículas, scroll cinematográfico y vitrina de producto.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="fx.css">
+<link rel="stylesheet" href="../_base/marca.css">
+<link rel="stylesheet" href="../_base/menu.css">
 <style>
 :root{--bg:#0d0d10;--fg:#f2efe9;--mut:#9a97a3;--line:rgba(255,255,255,.1);--azul:#a9c7f5;--lila:#c9b6f2;--burdeos:#7a2b3a;--beige:#efe6d8;
   --serif:"Instrument Serif",Georgia,serif;--sans:"Inter Tight",system-ui,sans-serif}
@@ -28,13 +30,11 @@ h2{font:800 clamp(40px,7vw,96px)/.95 var(--sans);letter-spacing:-.04em}
 .btn{display:inline-flex;align-items:center;gap:.6em;padding:16px 28px;border-radius:99px;font-weight:600;border:1px solid rgba(255,255,255,.25);--fill:var(--fg);color:var(--fg);transition:color .4s}
 .btn:hover{color:var(--bg)}
 
-/* nav de cristal */
-nav{position:fixed;top:14px;left:50%;translate:-50% 0;z-index:50;display:flex;gap:6px;align-items:center;padding:8px 8px 8px 20px;border-radius:99px;width:min(720px,100% - 24px);justify-content:space-between}
-nav .logo{font-weight:800;letter-spacing:-.03em}
-nav .links{display:flex;gap:2px}
-nav .links a{padding:9px 14px;border-radius:99px;font-size:14px;color:#d8d5de}
-nav .links a:hover{background:rgba(255,255,255,.1)}
-@media (max-width:640px){nav .links a:not(:last-child){display:none}}
+/* barra, menú, contacto y pie: comunes (../_base/menu.css + sitio.js). Aquí solo se oculta la barra de progreso común: esta página ya tiene la suya. */
+.progreso{display:none}
+.miga{display:inline-flex;align-items:center;gap:8px;margin-bottom:26px;padding:9px 16px;border-radius:99px;font:600 14px/1 var(--sans);color:#d8d5de;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06)}
+.miga a{color:#fff;font-weight:700}.miga a:hover{text-decoration:underline}
+.miga span{opacity:.5}
 
 /* 00 hero */
 .hero{min-height:100svh;display:grid;place-items:center;text-align:center;border:0;padding:120px 0 60px}
@@ -134,17 +134,13 @@ nav .links a:hover{background:rgba(255,255,255,.1)}
 footer{padding:60px 0 90px;color:var(--mut);text-align:center;border-top:1px solid var(--line)}
 </style>
 </head>
-<body data-fx-cursor>
+<body data-fx-cursor data-pagina="efectos">
 <div class="fx-progress"></div>
-
-<nav class="fx-glass">
-  <span class="logo">Muestrario</span>
-  <div class="links"><a href="#e01">Tipografía</a><a href="#e03">Líquido</a><a href="#e09">Scroll</a><a href="#e10">Vitrina</a></div>
-</nav>
 
 <!-- 00 · HERO: gradient mesh + grano + kinetic type + botón magnético -->
 <header class="hero fx-mesh fx-grain" id="e00">
   <div class="wrap">
+    <div class="miga" data-fx="reveal"><a href="../webs.html">Webs a medida</a><span>/</span>Efectos</div><br>
     <div class="tag" data-fx="reveal"><b>00</b> Portada · gradient mesh</div>
     <h1 data-fx="split" data-by="chars">Webs que se <em>sienten</em> caras</h1>
     <p data-fx="reveal" data-delay=".6">Cada bloque de esta página es un efecto numerado. Elige los que te gusten y se adaptan a tu marca, tus colores y tu estilo.</p>
@@ -276,7 +272,7 @@ footer{padding:60px 0 90px;color:var(--mut);text-align:center;border-top:1px sol
   <button class="cerrar fx-glass" aria-label="Cerrar">×</button>
 </div>
 
-<footer>Muestrario · efectos numerados 00–10 · todo funciona en móvil y respeta "reducir movimiento"</footer>
+<script src="../_base/sitio.js"></script>
 
 <script src="fx.js" defer></script>
 <script>
@@ -302,6 +298,5 @@ det.querySelector('.cerrar').addEventListener('click', cerrar);
 det.querySelector('.btn').addEventListener('click', e => { e.preventDefault(); cerrar(); });
 addEventListener('keydown', e => { if (e.key === 'Escape' && det.classList.contains('open')) cerrar(); });
 </script>
-<script src="../_base/firma.js" data-modo="plantilla" defer></script>
 </body>
 </html>
