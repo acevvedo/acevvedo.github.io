@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Momento Noir · vitrina</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Hanken+Grotesk:wght@300;400;500&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070605;--fg:#f3ece1;--mut:#9a9183;--oro:#cfa962;--oro2:#8a6a32;
+  --serif:"Bodoni Moda",Didot,Georgia,serif;--sans:"Hanken Grotesk",system-ui,sans-serif;--arabe:"Amiri",serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#222;display:flex;flex-direction:column;align-items:center;gap:40px;padding:40px 0}
+body.limpia{padding:0;gap:0;background:var(--bg)}
+body.limpia .pieza:not(.activa){display:none}
+
+.pieza{position:relative;width:1080px;height:1350px;overflow:hidden;color:var(--fg);font:300 20px/1.5 var(--sans);
+  background:radial-gradient(70% 55% at 50% 48%,#1d150d 0%,#0b0907 60%,#050403 100%)}
+.pieza.historia{height:1920px}
+
+/* pared de piedra muy oscura detrás */
+.pared{position:absolute;inset:0;background:url(../img/pared.webp) center/cover;opacity:.22;mix-blend-mode:luminosity}
+.pared::after{content:"";position:absolute;inset:0;background:radial-gradient(60% 50% at 50% 50%,transparent,rgba(5,4,3,.9))}
+.agua{position:absolute;left:50%;top:150px;transform:translateX(-50%);font:400 560px/1 var(--arabe);color:transparent;
+  -webkit-text-stroke:1.2px rgba(207,169,98,.10);white-space:nowrap;pointer-events:none}
+.historia .agua{top:360px;font-size:640px}
+
+/* cabecera */
+.cab{position:absolute;left:0;right:0;top:64px;text-align:center}
+.historia .cab{top:250px}
+.cap{font:400 15px/1 var(--sans);letter-spacing:.42em;text-transform:uppercase;color:var(--oro)}
+.cab h1{display:inline-block;padding:0 40px 10px;font:400 150px/.9 var(--serif);font-style:italic;letter-spacing:-.02em;margin-top:22px;font-variation-settings:"opsz" 18;
+  background:linear-gradient(180deg,#fff6e6 10%,#e7cf9d 55%,#a9853f 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cab .noir{display:flex;align-items:center;justify-content:center;gap:22px;margin-top:14px;font:500 22px/1 var(--sans);letter-spacing:.9em;margin-right:-.9em;color:var(--fg)}
+.cab .noir::before,.cab .noir::after{content:"";width:70px;height:1px;background:linear-gradient(90deg,transparent,var(--oro))}
+.cab .noir::after{transform:scaleX(-1);margin-left:-.9em}
+
+/* vitrina: hueco arqueado en la piedra */
+.vit{position:absolute;left:50%;transform:translateX(-50%);width:440px;height:800px;top:390px}
+.historia .vit{width:440px;height:900px;top:620px}
+.hueco{position:absolute;inset:0;border-radius:220px 220px 10px 10px;overflow:hidden;
+  background:linear-gradient(180deg,rgba(0,0,0,.15),rgba(0,0,0,.75)),url(../img/nicho.webp) center/cover;
+  box-shadow:inset 0 30px 60px rgba(0,0,0,.95),inset 0 -10px 40px rgba(0,0,0,.8),inset 18px 0 40px rgba(0,0,0,.7),inset -18px 0 40px rgba(0,0,0,.7),
+    0 0 0 2px rgba(0,0,0,.9),0 0 0 3px rgba(207,169,98,.35),0 40px 80px -30px rgba(0,0,0,.9)}
+.historia .hueco{border-radius:220px 220px 10px 10px}
+.hueco::before{content:"";position:absolute;inset:0;background:#7a5420;mix-blend-mode:color;opacity:.55}
+/* foco cálido desde arriba */
+.hueco::after{content:"";position:absolute;inset:0;
+  background:radial-gradient(55% 32% at 50% 4%,rgba(255,214,150,.55),transparent 75%),
+             conic-gradient(from 180deg at 50% -4%,transparent 160deg,rgba(255,220,160,.16) 172deg,rgba(255,226,170,.22) 180deg,rgba(255,220,160,.16) 188deg,transparent 200deg),
+             radial-gradient(50% 9% at 50% 88%,rgba(255,200,120,.35),transparent 80%)}
+.lampara{position:absolute;left:50%;top:22px;transform:translateX(-50%);width:120px;height:6px;border-radius:9px;
+  background:#fff3dc;box-shadow:0 0 18px 6px rgba(255,220,160,.7),0 0 60px 20px rgba(255,200,120,.35);z-index:2}
+
+.frasco{position:absolute;left:50%;bottom:118px;transform:translateX(-50%);height:600px;z-index:3;
+  filter:drop-shadow(0 26px 22px rgba(0,0,0,.85)) drop-shadow(0 0 30px rgba(207,169,98,.22))}
+.historia .frasco{height:660px;bottom:132px}
+/* peana negra piano con reflejo */
+.peana{position:absolute;left:50%;transform:translateX(-50%);bottom:40px;width:300px;height:80px;z-index:2;
+  background:linear-gradient(180deg,#26211b 0%,#0c0a08 22%,#050403 100%);border-radius:4px;overflow:hidden;
+  box-shadow:0 1px 0 rgba(207,169,98,.6) inset,0 20px 40px rgba(0,0,0,.8)}
+.historia .peana{width:300px;height:92px}
+.peana img{position:absolute;left:50%;top:0;transform:translateX(-50%) scaleY(-1);height:600px;transform-origin:top;opacity:.22;
+  -webkit-mask:linear-gradient(0deg,transparent 88%,#000 100%);mask:linear-gradient(0deg,transparent 88%,#000 100%)}
+.historia .peana img{height:660px}
+.peana::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:linear-gradient(90deg,transparent,var(--oro2),transparent)}
+
+/* columnas de características */
+.col{position:absolute;top:470px;width:240px;display:grid;gap:44px}
+.historia .col{top:760px;gap:60px}
+.col.izq{left:62px;text-align:right}
+.col.der{right:62px;text-align:left}
+.col h3{font:400 13px/1 var(--sans);letter-spacing:.34em;text-transform:uppercase;color:var(--oro);margin-bottom:12px}
+.col p{font:400 25px/1.3 var(--serif);color:var(--fg)}
+.col p small{display:block;font:300 15px/1.4 var(--sans);color:var(--mut);margin-top:4px}
+.col .linea{display:flex;align-items:center;gap:12px}
+.col.izq .linea{justify-content:flex-end}
+.col .linea::before{content:"";width:34px;height:1px;background:var(--oro);opacity:.7}
+.col.izq .linea::before{order:2}
+.grande{display:inline-block;padding:0 14px 6px 4px;font:400 64px/1 var(--serif)!important;font-style:italic!important;
+  background:linear-gradient(180deg,#fff2d6,#cfa962);-webkit-background-clip:text;background-clip:text;color:transparent!important}
+
+/* pie */
+.pie{position:absolute;left:62px;right:62px;bottom:62px;display:flex;align-items:flex-end;justify-content:space-between}
+.historia .pie{bottom:270px}
+.precio .cap{font-size:13px;color:var(--mut)}
+.precio b{display:block;font:400 64px/1 var(--serif);margin-top:10px;color:var(--fg)}
+.precio b sup{font-size:30px;vertical-align:top;margin-left:4px;color:var(--oro)}
+.marca{text-align:center}
+.marca b{display:block;font:400 34px/1 var(--serif);letter-spacing:.42em;margin-right:-.42em}
+.marca small{display:block;font:400 11px/1 var(--sans);letter-spacing:.34em;margin-top:8px;color:var(--mut)}
+.marca .ar{display:block;font:400 22px/1 var(--arabe);color:var(--oro);margin-bottom:6px}
+.pedir{text-align:right}
+.pedir .btn{display:inline-block;padding:18px 28px;border:1px solid var(--oro);border-radius:99px;font:400 14px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--fg)}
+.pedir small{display:block;margin-top:12px;font:300 14px/1 var(--sans);color:var(--mut);letter-spacing:.08em}
+
+.borde{position:absolute;inset:26px;border:1px solid rgba(207,169,98,.22);pointer-events:none}
+.grano{position:absolute;inset:0;pointer-events:none;opacity:.35;mix-blend-mode:overlay;
+  background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 .6 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+</style>
+</head>
+<body>
+
+<template id="t">
+  <div class="pared"></div>
+  <div class="agua">لحظة</div>
+  <div class="borde"></div>
+
+  <div class="cab">
+    <div class="cap">Riiffs Parfums · Extrait de Parfum</div>
+    <h1>Momento</h1>
+    <div class="noir">NOIR</div>
+  </div>
+
+  <div class="col izq">
+    <div><h3>Salida</h3><p>Azafrán imperial<small>azúcar moreno tostado · mandarina</small></p></div>
+    <div><h3>Corazón</h3><p>Rosa de Damasco<small>haba tonka · oud de Camboya</small></p></div>
+    <div><h3>Fondo</h3><p>Caramelo fundido<small>amberwood · cedro del Atlas</small></p></div>
+  </div>
+
+  <div class="vit">
+    <div class="hueco"></div>
+    <div class="lampara"></div>
+    <div class="peana"><img src="../img/frascos/riiffs-momento-negro.webp" alt=""></div>
+    <img class="frasco" src="../img/frascos/riiffs-momento-negro.webp" alt="Momento Noir">
+  </div>
+
+  <div class="col der">
+    <div><h3>Fijación</h3><p class="grande"><span style="-webkit-text-fill-color:#cfa962;font-style:normal">+</span>20 h</p></div>
+    <div><h3>Estela</h3><p>Misteriosa<br>y sensual</p></div>
+    <div><h3>Ideal para</h3><p>Noches frías<small>eventos de etiqueta · fiestas</small></p></div>
+  </div>
+
+  <div class="pie">
+    <div class="cap" style="width:100%;text-align:center">100 ml · Familia oriental</div>
+  </div>
+  <div class="grano"></div>
+</template>
+
+<div class="pieza post" id="post"></div>
+<div class="pieza historia" id="historia"></div>
+
+<script>
+const t = document.getElementById("t");
+document.querySelectorAll(".pieza").forEach(p => p.appendChild(t.content.cloneNode(true)));
+const q = new URLSearchParams(location.search);
+if (q.has("f")) { document.body.classList.add("limpia"); document.getElementById(q.get("f")).classList.add("activa"); }
+</script>
+</body>
+</html>

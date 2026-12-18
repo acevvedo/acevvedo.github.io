@@ -131,6 +131,13 @@ header p{color:var(--mut);max-width:52ch;font-size:clamp(17px,1.7vw,20px)}
 .extra h3{font:800 clamp(30px,4vw,50px)/1 var(--sans);letter-spacing:-.04em}
 .extra p{color:#55515a;margin-top:10px}
 .extra a{padding:14px 24px;border-radius:99px;background:#151417;color:#fff;font-weight:700}
+.extra.mas{display:grid;grid-template-columns:minmax(0,1fr) auto auto;margin-top:0;color:var(--fg);text-decoration:none;background:linear-gradient(140deg,#151417,#2a1318);color:#f4f1ec;transition:transform .4s}
+.extra.mas:hover{transform:translateY(-4px)}
+.extra.mas p{color:#b6a9ad;max-width:52ch}
+.extra.mas .fotos{display:flex}.extra.mas .fotos img{width:clamp(56px,7vw,90px);aspect-ratio:4/5;object-fit:cover;border-radius:12px;border:3px solid #151417;margin-left:-18px;box-shadow:0 14px 30px -14px rgba(0,0,0,.6)}
+.extra.mas .fotos img:nth-child(1){rotate:-6deg}.extra.mas .fotos img:nth-child(3){rotate:6deg;border-radius:50%;aspect-ratio:1;align-self:center}
+.extra.mas .ir{padding:14px 24px;border-radius:99px;background:#f4f1ec;color:#151417;font-weight:700;white-space:nowrap}
+@media (max-width:760px){.extra.mas{grid-template-columns:1fr}.extra.mas .fotos img:first-child{margin-left:0}.extra.mas .ir{justify-self:start}}
 .contacto{border-top:1px solid var(--line);padding:clamp(70px,9vw,110px) 0 20px}
 .contacto .caja{position:relative;overflow:hidden;border-radius:36px;padding:clamp(30px,6vw,72px);background:linear-gradient(150deg,#dfe9fb,#ece4fb 55%,#f6e9ee);border:1px solid rgba(255,255,255,.85);box-shadow:0 30px 80px -40px rgba(60,40,90,.35)}
 .contacto .k{font:600 13px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--burdeos)}
@@ -249,7 +256,7 @@ header p{color:var(--mut);max-width:52ch;font-size:clamp(17px,1.7vw,20px)}
 <body data-fondo>
 <div class="barra">
   <a class="ig-tag" href="https://www.instagram.com/acevvedoo/" target="_blank" rel="noopener"><span class="av"><img src="_base/yo.jpg" alt="Nicolás Acevedo"></span><span><b>@acevvedoo</b><small>Webs a medida</small></span></a>
-  <nav><a href="index.html#packs" class="on">Packs</a><a href="muestrario/index.html">Efectos</a><a href="index.html#contacto">Contacto</a></nav>
+  <nav><a href="index.html#packs" class="on">Packs</a><a href="muestrario/index.html">Efectos</a><a href="servicios/index.html">Más servicios</a><a href="index.html#contacto">Contacto</a></nav>
   <a class="escr fx-btn-fill" data-fx="magnetic" href="https://ig.me/m/acevvedoo" target="_blank" rel="noopener"><img src="_base/ig.png" alt=""><span>Escríbeme</span></a>
 </div>
 <header class="wrap" style="position:relative">
@@ -306,6 +313,11 @@ header p{color:var(--mut);max-width:52ch;font-size:clamp(17px,1.7vw,20px)}
     <div><h3>¿Quieres ver los efectos?</h3><p>Letras animadas, formas líquidas, cristal, partículas, scroll de cine… cada uno con su número.</p></div>
     <div style="display:flex;gap:10px;flex-wrap:wrap"><a href="muestrario/index.html">Ver el muestrario →</a></div>
   </div>
+  <a class="extra mas" href="servicios/index.html">
+    <div><h3>Y además de tu web…</h3><p>Tu marca, flyers, redes, vídeos animados en 3D y PDFs, todo con el mismo estilo que tu web. Trabajos reales.</p></div>
+    <div class="fotos" aria-hidden="true"><img src="servicios/img/fly-cena.jpg" alt=""><img src="servicios/img/hist-dic-1.jpg" alt=""><img src="servicios/img/nareva-logo.jpg" alt=""></div>
+    <span class="ir">Ver todo lo que hacemos →</span>
+  </a>
 </section>
 
 <section class="wrap contacto" id="contacto">
