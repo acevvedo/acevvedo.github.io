@@ -41,3 +41,6 @@
 .firma-pie .bts img{width:18px;height:18px}
 .firma-pie .legal{width:min(1240px,100% - 32px);margin:60px auto 0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px;color:#77737a;border-top:1px solid rgba(255,255,255,.1);padding-top:22px}
 @media (max-width:860px){.firma-pie .w{grid-template-columns:1fr}}
+/* la firma y su punto van siempre juntos en la misma línea */
+.firma-pie h2{display:block;font-size:clamp(48px,8vw,132px)}
+.firma-pie h2 .av{display:inline-block;vertical-align:middle;margin:0 .18em .08em 0}
