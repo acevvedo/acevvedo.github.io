@@ -34,10 +34,10 @@
   const a = document.createElement('a'); a.className = 'acv-firma';
   if (modo === 'propuesta') {
     a.href = 'https://www.instagram.com/acevvedoo/'; a.target = '_blank'; a.rel = 'noopener';
-    a.innerHTML = `<span class="av"><img src="${base}yo.jpg" alt=""></span><span><small>Propuesta de diseño · maqueta</small>por @acevvedoo</span>`;
+    a.innerHTML = `<span class="av"><img src="${base}perfil-campo.jpg" alt=""></span><span><small>Propuesta de diseño · maqueta</small>por @acevvedoo</span>`;
   } else {
     a.href = cat;
-    a.innerHTML = `<span class="av"><img src="${base}yo.jpg" alt=""></span><span><small>Diseño original de @acevvedoo</small><span class="vuelta">←</span> Ver catálogo</span>`;
+    a.innerHTML = `<span class="av"><img src="${base}perfil-campo.jpg" alt=""></span><span><small>Diseño original de @acevvedoo</small><span class="vuelta">←</span> Ver catálogo</span>`;
   }
   a.setAttribute('aria-label', modo === 'propuesta' ? 'Propuesta de diseño de @acevvedoo' : 'Volver al catálogo de @acevvedoo');
   const poner = () => { document.body.append(cr); if (modo !== 'credito') document.body.append(a); };

@@ -37,7 +37,7 @@ const SVG_WA = '<svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d=
   document.body.insertAdjacentHTML('afterbegin', `
   <div class="progreso" id="progreso" aria-hidden="true"></div>
   <div class="barra">
-    <a class="ig-tag" href="${R}index.html"><span class="av"><img src="${R}_base/yo.jpg" alt="Nicolás Acevedo"></span><span><b>@acevvedoo</b><small>Webs a medida y diseño</small></span></a>
+    <a class="ig-tag" href="${R}index.html"><span class="av"><img src="${R}_base/perfil-campo.jpg" alt="Nicolás Acevedo"></span><span><b>@acevvedoo</b><small>Webs a medida y diseño</small></span></a>
     <nav id="nav" aria-label="Páginas"><a href="${R}index.html"${yo === 'inicio' ? ' class="on" aria-current="page"' : ''}>Inicio</a>${PAGINAS.map(navItem).join('')}</nav>
     <div class="der">
       <button class="hamb" id="hamb" type="button" aria-expanded="false" aria-controls="menu"><span class="rayas"><i></i></span><span>Menú</span></button>
@@ -85,7 +85,7 @@ const SVG_WA = '<svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d=
   </section>
   <footer class="firma-pie">
     <div class="w">
-      <div><span class="kk">Hecho a mano, no con plantillas de internet</span><h2><span class="av"><img src="${R}_base/yo.jpg" alt=""></span>@acevvedoo<em>.</em></h2></div>
+      <div><span class="kk">Hecho a mano, no con plantillas de internet</span><h2><span class="av"><img src="${R}_base/perfil-campo.jpg" alt=""></span>@acevvedoo</h2></div>
       <div><p>Soy Nicolás. Diseño y programo cada web, y llevo tu estilo a todo lo demás: marca, redes, flyers, documentos y vídeo. Escríbeme y lo hablamos sin compromiso.</p>
         <div class="bts"><a class="ig" href="https://ig.me/m/acevvedoo" target="_blank" rel="noopener"><img src="${R}_base/ig.png" alt="">Escríbeme por Instagram</a><a class="wa" href="${WA(msg)}" target="_blank" rel="noopener">WhatsApp</a></div></div>
     </div>
