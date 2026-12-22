@@ -608,3 +608,9 @@ header.inicio{padding-bottom:0}
 .abanico img{width:56%;bottom:auto;top:50%;translate:0 -50%}
 .abanico.movs img{width:44%}
 .c-doc .abanico img{width:52%}
+
+/* Cursivas con degradado: aire alrededor para que no se corten colas ni remates (y, g, j…). El margen negativo lo compensa. */
+.fx-split .fx-wi{padding:.06em .16em .26em}
+.fx-split .fx-w{padding:0;margin:-.06em -.16em -.26em}
+.txt-arco,h1 em,.packs h2 em,.capitulo h2 em,.home-cab h2 em,.mini-pasos h3 em,.ex-cab h2 em{padding:.06em .16em .26em;margin-inline:-.16em -.1em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+@media(min-width:700px){h1 em{margin-left:-.06em}}
